@@ -47,9 +47,9 @@ if st.button("Predict Risk"):
 
     st.progress(float(risk))
 
-    if risk > 0.5:
+    if risk > 0.6:
         st.error("🔴 High Risk")
-    elif risk > 0.25:
+    elif risk > 0.3:
         st.warning("🟡 Medium Risk")
     else:
         st.success("🟢 Low Risk")
